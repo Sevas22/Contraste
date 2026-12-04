@@ -1,29 +1,63 @@
 [
   {
-    "destino": "promotoria-volanteo-punto-de-venta",
-    "origen": "C:/Users/sebas/OneDrive/Documentos/Desktop/contraste fotos/Videos contraste -20261204T154220Z-1-001/Videos contraste/IMG_8047.HEIC",
-    "pie": "Equipo de promotoría entregando volantes en la entrada de un punto de venta, con inflable de marca y bandera.",
-    "fuente": "Archivo de Contraste Agencia",
-    "anclaje": 0.35
+    "destino": "fachada-con-inflables",
+    "origen": "C:/Users/sebas/AppData/Local/Temp/claude/43850984ef30468a/68fa89ae-6069-4560-a8f4-4f258c306e34/scratchpad/full/fachada-con-inflables.png",
+    "pie": "Arco y figura inflables montados en la fachada de la tienda: visibilidad que se lee desde la otra acera.",
+    "fuente": "Archivo de Contraste Agencia"
   },
   {
-    "destino": "inflable-de-marca-en-punto-de-venta",
-    "origen": "C:/Users/sebas/OneDrive/Documentos/Desktop/contraste fotos/Videos contraste -20261204T154220Z-1-001/Videos contraste/IMG_8048.HEIC",
-    "pie": "Inflable de marca y bandera tipo vela montados en la fachada de la tienda: visibilidad que se ve desde la otra acera.",
-    "fuente": "Archivo de Contraste Agencia",
-    "anclaje": 0.3
+    "destino": "promotor-volanteo-entrada",
+    "origen": "C:/Users/sebas/AppData/Local/Temp/claude/43850984ef30468a/68fa89ae-6069-4560-a8f4-4f258c306e34/scratchpad/full/promotor-volanteo-entrada.png",
+    "pie": "Promotor entregando material en la entrada del punto de venta, con el arco de marca detrás.",
+    "fuente": "Archivo de Contraste Agencia"
   },
   {
-    "destino": "impulso-en-centro-comercial",
-    "origen": "C:/Users/sebas/OneDrive/Documentos/Desktop/contraste fotos/Videos contraste -20261204T154220Z-1-001/Videos contraste/IMG_8084.HEIC",
-    "pie": "Impulso de producto en centro comercial: la promotora muestra la referencia que se está activando.",
-    "fuente": "Archivo de Contraste Agencia",
-    "anclaje": 0.12
+    "destino": "botarga-de-marca-en-tienda",
+    "origen": "C:/Users/sebas/AppData/Local/Temp/claude/43850984ef30468a/68fa89ae-6069-4560-a8f4-4f258c306e34/scratchpad/full/botarga-de-marca-en-tienda.png",
+    "pie": "Botarga de marca en la puerta del punto de venta, que es lo que hace que la gente se detenga y mire.",
+    "fuente": "Archivo de Contraste Agencia"
   },
   {
-    "destino": "exhibicion-de-marca-en-isla",
-    "origen": "C:/Users/sebas/OneDrive/Documentos/Desktop/contraste fotos/Videos contraste -20261204T154220Z-1-001/Videos contraste/IMG_8085.HEIC",
-    "pie": "Exhibición de marca en isla, con producto agrupado por línea y la pieza gráfica a la altura de los ojos.",
+    "destino": "botarga-y-bandera-en-calle",
+    "origen": "C:/Users/sebas/AppData/Local/Temp/claude/43850984ef30468a/68fa89ae-6069-4560-a8f4-4f258c306e34/scratchpad/full/botarga-y-bandera-en-calle.png",
+    "pie": "Botarga y bandera tipo vela en vía pública, atrayendo tráfico hacia la tienda.",
+    "fuente": "Archivo de Contraste Agencia"
+  },
+  {
+    "destino": "demostracion-de-producto-en-stand",
+    "origen": "C:/Users/sebas/AppData/Local/Temp/claude/43850984ef30468a/68fa89ae-6069-4560-a8f4-4f258c306e34/scratchpad/full/demostracion-de-producto-en-stand.png",
+    "pie": "Demostración de producto en stand de centro comercial, con la clienta sentada y atendida de uno en uno.",
+    "fuente": "Archivo de Contraste Agencia"
+  },
+  {
+    "destino": "aplicacion-de-producto-a-cliente",
+    "origen": "C:/Users/sebas/AppData/Local/Temp/claude/43850984ef30468a/68fa89ae-6069-4560-a8f4-4f258c306e34/scratchpad/full/aplicacion-de-producto-a-cliente.png",
+    "pie": "Aplicación del producto sobre la clienta: la prueba real, que es lo que ninguna pauta puede dar.",
+    "fuente": "Archivo de Contraste Agencia"
+  },
+  {
+    "destino": "mesa-de-producto-en-activacion",
+    "origen": "C:/Users/sebas/AppData/Local/Temp/claude/43850984ef30468a/68fa89ae-6069-4560-a8f4-4f258c306e34/scratchpad/full/mesa-de-producto-en-activacion.png",
+    "pie": "Mesa de producto en la activación, con el portafolio ordenado por línea y a la vista.",
+    "fuente": "Archivo de Contraste Agencia"
+  },
+  {
+    "destino": "asesoria-de-marca-en-punto",
+    "origen": "C:/Users/sebas/AppData/Local/Temp/claude/43850984ef30468a/68fa89ae-6069-4560-a8f4-4f258c306e34/scratchpad/full/asesoria-de-marca-en-punto.png",
+    "pie": "Asesoría uno a uno en el punto: el equipo explica el producto y resuelve la duda concreta.",
+    "fuente": "Archivo de Contraste Agencia",
+    "anclaje": 0.15
+  },
+  {
+    "destino": "stand-de-marca-en-centro-comercial",
+    "origen": "C:/Users/sebas/AppData/Local/Temp/claude/43850984ef30468a/68fa89ae-6069-4560-a8f4-4f258c306e34/scratchpad/full/stand-de-marca-en-centro-comercial.png",
+    "pie": "Stand de marca en centro comercial, con arco de entrada y equipo atendiendo.",
+    "fuente": "Archivo de Contraste Agencia"
+  },
+  {
+    "destino": "exhibicion-en-gondola",
+    "origen": "C:/Users/sebas/AppData/Local/Temp/claude/43850984ef30468a/68fa89ae-6069-4560-a8f4-4f258c306e34/scratchpad/full/exhibicion-en-gondola.png",
+    "pie": "Exhibición de marca en góndola: producto agrupado por línea y la gráfica a la altura de los ojos.",
     "fuente": "Archivo de Contraste Agencia"
   }
 ]

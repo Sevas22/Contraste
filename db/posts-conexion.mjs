@@ -65,7 +65,7 @@ export const posts = [
       'BTL es la parte del marketing que no sale en televisión: se vive en la calle, en el punto de venta y en los eventos. Qué significa, cómo funciona y ejemplos reales en Colombia.',
     metaDescription:
       'Qué significa BTL en marketing, qué tipos de acciones incluye y ejemplos reales de activaciones ejecutadas en Colombia, contados por la agencia que las hizo.',
-    coverUrl: '/media/hero-resultados.jpg',
+    coverUrl: '/media/blog/aplicacion-de-producto-a-cliente.jpg',
     location: 'Medellín',
     niches: ['bebidas', 'consumo-masivo'],
     keywords: [
@@ -283,7 +283,7 @@ Otros seis casos, con lo que se hizo en cada uno, están en [Activaciones de mar
       'Un partido con leyendas del Once Caldas, una chirimía que recorrió cuatro municipios y un show en Yarumal. Siete activaciones BTL reales y qué se puede aprender de cada una.',
     metaDescription:
       'Siete activaciones de marca reales en Antioquia: fútbol, chirimía, conciertos y trade marketing con Ron Viejo de Caldas y Aguardiente Amarillo.',
-    coverUrl: '/media/nichos/bebidas-alcoholicas.jpg',
+    coverUrl: '/media/blog/botarga-de-marca-en-tienda.jpg',
     location: 'Antioquia',
     niches: ['bebidas', 'consumo-masivo'],
     keywords: [

@@ -101,7 +101,7 @@ export const posts = [
       'Pagar el patrocinio es la mitad del gasto y ninguna de la ganancia. Lo que decide si sirvió es lo que la marca hace dentro del evento. Qué incluye activar un patrocinio y cómo se mide.',
     metaDescription:
       'Qué es la activación de un patrocinio, por qué el logo no basta, qué se negocia además del derecho de marca y cómo medir si el patrocinio se rentabilizó.',
-    coverUrl: '/media/activacion-02.jpg',
+    coverUrl: '/media/blog/stand-de-marca-en-centro-comercial.jpg',
     location: 'Colombia',
     niches: ['bebidas', 'consumo-masivo', 'tecnologia'],
     keywords: [

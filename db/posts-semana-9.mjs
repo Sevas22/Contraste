@@ -318,7 +318,7 @@ Si una propuesta está muy por debajo de las otras dos, pregunta exactamente dó
       'La pregunta que se resuelve a ojo y decide el resultado. Cómo se calcula el equipo según el flujo del punto, la duración de la interacción y las horas de operación, con los números de referencia.',
     metaDescription:
       'Cómo calcular cuántas promotoras necesita una activación según el flujo del punto, la duración de la interacción y las horas, con cifras de referencia.',
-    coverUrl: '/media/activacion-01.jpg',
+    coverUrl: '/media/blog/promotor-volanteo-entrada.jpg',
     location: 'Colombia',
     niches: ['consumo-masivo', 'bebidas'],
     keywords: [
@@ -419,7 +419,7 @@ El perfil, la selección y el entrenamiento están en [Promotoras e impulsadoras
       'En alimentos la prueba lo decide casi todo, y por eso la operación es más exigente: manipulación, cadena de frío, permisos sanitarios y un equipo que sepa de higiene además de vender. Qué cambia.',
     metaDescription:
       'Cómo se hacen activaciones BTL para marcas de alimentos: degustación, manipulación, cadena de frío, permisos sanitarios y medición en punto de venta.',
-    coverUrl: '/media/nichos/consumo-masivo.jpg',
+    coverUrl: '/media/blog/mesa-de-producto-en-activacion.jpg',
     location: 'Colombia',
     niches: ['consumo-masivo'],
     keywords: [

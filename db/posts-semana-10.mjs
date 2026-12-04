@@ -93,7 +93,7 @@ export const posts = [
       'La ciudad tiene entornos muy distintos y cada uno pide una mecánica. Centros comerciales, corredores comerciales de barrio, parques, zonas universitarias y el Valle de Aburrá entero: qué funciona en cada sitio.',
     metaDescription:
       'Dónde activar una marca en Medellín: centros comerciales, corredores de barrio, parques, zonas universitarias y municipios del Valle de Aburrá.',
-    coverUrl: '/media/hero-agencia.jpg',
+    coverUrl: '/media/blog/fachada-con-inflables.jpg',
     location: 'Medellín, Antioquia',
     niches: ['consumo-masivo', 'bebidas'],
     keywords: [
@@ -421,7 +421,7 @@ Es uno de los siete fallos que desarrollamos en [Errores que arruinan una activa
       'Fuera de las capitales la activación cambia de reglas: manda la fiesta del pueblo, el permiso se habla distinto y la gente ya salió de casa con ganas. Cómo se opera el territorio, con casos reales.',
     metaDescription:
       'Cómo se hacen activaciones BTL en municipios de Antioquia: calendario de fiestas, permisos, logística de ruta y casos reales en Jericó, Yarumal y Venecia.',
-    coverUrl: '/media/nichos/bebidas-alcoholicas.jpg',
+    coverUrl: '/media/blog/botarga-y-bandera-en-calle.jpg',
     location: 'Antioquia',
     niches: ['bebidas', 'consumo-masivo'],
     keywords: [

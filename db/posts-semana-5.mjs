@@ -93,7 +93,7 @@ export const posts = [
       'No es poner una carpa con una marca encima. El marketing experiencial es diseñar algo que la persona hace, no que mira, y que después recuerda. Qué lo compone y cómo se construye una experiencia que sí deja algo.',
     metaDescription:
       'Qué es el marketing experiencial, en qué se diferencia del BTL, cómo se diseña una experiencia de marca paso a paso y cómo se mide lo que deja.',
-    coverUrl: '/media/activacion-02.jpg',
+    coverUrl: '/media/blog/aplicacion-de-producto-a-cliente.jpg',
     location: 'Antioquia',
     niches: ['bebidas', 'consumo-masivo', 'tecnologia'],
     keywords: [
@@ -191,7 +191,7 @@ Si quieres ver cómo se traduce a tu sector, están [bebidas](${L.bebidas}), [co
       'En diciembre todo se vende más y todo cuesta más. Personal, producción y espacios se agotan semanas antes. Qué hay que tener cerrado en octubre para que la campaña de fin de año salga.',
     metaDescription:
       'Cómo planear las activaciones BTL de fin de año: cuándo se cierra cada cosa, qué sube de precio en diciembre y qué mecánicas funcionan en temporada.',
-    coverUrl: '/media/nichos/bebidas-alcoholicas.jpg',
+    coverUrl: '/media/blog/fachada-con-inflables.jpg',
     location: 'Antioquia',
     niches: ['bebidas', 'consumo-masivo'],
     keywords: [

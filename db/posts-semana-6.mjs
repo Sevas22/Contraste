@@ -199,7 +199,7 @@ Si tienes una campaña para Bogotá, [cuéntanos el objetivo](${L.contacto}) y l
       'En el canal moderno no se activa donde uno quiere: se activa donde la cadena autoriza, cuando autoriza y con las reglas que pone. Cómo se negocia el espacio y qué hay que tener listo antes de pisar la tienda.',
     metaDescription:
       'Cómo se hacen activaciones BTL en supermercados y grandes superficies: negociación del espacio, reglas de montaje, equipo, permisos y qué se mide.',
-    coverUrl: '/media/nichos/consumo-masivo.jpg',
+    coverUrl: '/media/blog/exhibicion-en-gondola.jpg',
     location: 'Colombia',
     niches: ['consumo-masivo', 'bebidas'],
     keywords: [
@@ -299,7 +299,7 @@ Si quieres activar en cadena y no sabes por dónde empezar la negociación, [esc
       'Un stand bonito y vacío es el resultado más caro de una feria. Qué decide que la gente entre, cuánto se invierte en estructura frente a equipo y qué hay que tener resuelto antes del montaje.',
     metaDescription:
       'Cómo se diseña un stand de feria que atraiga gente: ubicación, apertura, mecánica, equipo y montaje. Qué presupuestar y qué errores salen caros.',
-    coverUrl: '/media/activacion-02.jpg',
+    coverUrl: '/media/blog/stand-de-marca-en-centro-comercial.jpg',
     location: 'Colombia',
     niches: ['tecnologia', 'inmobiliario', 'consumo-masivo'],
     keywords: [
@@ -404,7 +404,7 @@ Si tienes una feria en el calendario, [escríbenos](${L.contacto}) y lo revisamo
       'Un embajador no es una promotora con otro nombre ni un influencer barato. Es alguien que representa la marca de forma sostenida y con criterio propio. Cuándo tiene sentido, cómo se selecciona y cómo se mide.',
     metaDescription:
       'Qué es un embajador de marca, en qué se diferencia de una promotora y de un influencer, cuándo conviene tener uno y cómo se selecciona, entrena y mide.',
-    coverUrl: '/media/hero-agencia.jpg',
+    coverUrl: '/media/blog/asesoria-de-marca-en-punto.jpg',
     location: 'Colombia',
     niches: ['bebidas', 'tecnologia', 'consumo-masivo'],
     keywords: [

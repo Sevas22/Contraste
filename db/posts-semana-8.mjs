@@ -205,7 +205,7 @@ Si tienes una campaña para el Valle, [cuéntanos el objetivo](${L.contacto}).
       'Raspa y gana, compra y lleva, códigos, sorteos, premio inmediato. Cada mecánica atrae a un público distinto y tiene un riesgo distinto. Cuál encaja con tu objetivo y qué hay que controlar para que no se vuelva en contra.',
     metaDescription:
       'Qué mecánicas promocionales existen en BTL, cuál conviene según el objetivo, qué riesgos legales y operativos tiene cada una y cómo se controlan.',
-    coverUrl: '/media/activacion-01.jpg',
+    coverUrl: '/media/blog/mesa-de-producto-en-activacion.jpg',
     location: 'Colombia',
     niches: ['consumo-masivo', 'bebidas'],
     keywords: [
@@ -320,7 +320,7 @@ El segundo error más caro es no medir la mecánica aparte. Si no sabes cuántas
       'Un servicio no se puede probar ni llevar en una bolsa, y eso cambia la activación entera. Qué se hace cuando no hay producto físico y cómo se mide algo que se contrata semanas después.',
     metaDescription:
       'Cómo se hacen activaciones BTL para marcas de servicios como bancos, seguros y telcos: qué sustituye a la prueba de producto y cómo se mide el resultado.',
-    coverUrl: '/media/hero-resultados.jpg',
+    coverUrl: '/media/blog/asesoria-de-marca-en-punto.jpg',
     location: 'Colombia',
     niches: ['tecnologia', 'inmobiliario'],
     keywords: [
@@ -422,7 +422,7 @@ Si vendes algo que no se puede tocar y quieres llevarlo a la calle, [cuéntanos 
       'Llevar la muestra hasta la casa tiene una ventaja que ningún punto de venta da: el producto se prueba en el momento y el lugar donde se usa. También tiene riesgos que conviene conocer antes.',
     metaDescription:
       'Qué es el sampling puerta a puerta, cuándo conviene frente al punto de venta, cómo se planea la ruta, qué permisos hace falta y cómo se mide.',
-    coverUrl: '/media/nichos/consumo-masivo.jpg',
+    coverUrl: '/media/blog/botarga-y-bandera-en-calle.jpg',
     location: 'Colombia',
     niches: ['consumo-masivo', 'bebidas'],
     keywords: [
@@ -518,7 +518,7 @@ Medir muestras entregadas. Es la métrica de vanidad perfecta: sube siempre, no 
       'Miles de personas del mismo perfil, en un espacio cerrado y con rutinas previsibles. El campus es uno de los mejores entornos de activación que existen, y también uno de los más difíciles de conseguir.',
     metaDescription:
       'Cómo se hacen activaciones BTL en universidades: cómo se consigue el permiso, qué mecánicas funcionan en campus, cuándo activar y qué se mide.',
-    coverUrl: '/media/nichos/tecnologia.jpg',
+    coverUrl: '/media/blog/demostracion-de-producto-en-stand.jpg',
     location: 'Colombia',
     niches: ['tecnologia', 'consumo-masivo'],
     keywords: [

@@ -195,7 +195,7 @@ Todo por punto, por turno y por promotor. El método completo está en la landin
       'Regalar muestras no es una estrategia. Cómo se diseña una degustación que termina en venta y en recompra, qué equipo necesita y qué errores la arruinan.',
     metaDescription:
       'Cómo diseñar degustaciones y sampling en punto de venta: diferencia con el impulso, mecánica, equipo, permisos y qué medir para saber si funcionó.',
-    coverUrl: '/media/activacion-01.jpg',
+    coverUrl: '/media/blog/demostracion-de-producto-en-stand.jpg',
     location: 'Medellín',
     niches: ['bebidas', 'consumo-masivo'],
     keywords: [
@@ -301,7 +301,7 @@ En [Venecia, Antioquia](${L.venecia}), la degustación de Licor Esencial se comb
       'La tienda de barrio mueve una parte enorme del consumo en Colombia y casi ninguna marca la activa bien. Cómo se arma una ruta TAT y cómo se controla.',
     metaDescription:
       'Cómo hacer trade marketing en canal tradicional (TAT): rutas, cobertura, relación con el tendero, material POP y control de la operación tienda a tienda.',
-    coverUrl: '/media/nichos/consumo-masivo.jpg',
+    coverUrl: '/media/blog/exhibicion-en-gondola.jpg',
     location: 'Antioquia',
     niches: ['consumo-masivo'],
     keywords: [

@@ -184,7 +184,7 @@ Si quieres ver cómo se traduce esto a tu sector, están las páginas de [bebida
       'Una campaña BTL no empieza con la idea, empieza con el objetivo. Los seis pasos que separan un brief de una operación en calle que se puede medir, con los tiempos reales de cada uno.',
     metaDescription:
       'Cómo se planea una campaña BTL: objetivo, mecánica, puntos, equipo, permisos, producción y medición. Los seis pasos, en orden y con tiempos reales.',
-    coverUrl: '/media/activacion-01.jpg',
+    coverUrl: '/media/blog/promotor-volanteo-entrada.jpg',
     location: 'Antioquia',
     niches: ['consumo-masivo', 'bebidas'],
     keywords: [
@@ -290,7 +290,7 @@ Si quieres que revisemos tu brief, [escríbenos](${L.contacto}).
       'Se usan como sinónimos y no lo son. Uno busca cobertura en la calle y el otro busca sorprender con poco presupuesto. Qué los diferencia y cuándo conviene cada uno dentro de una campaña BTL.',
     metaDescription:
       'Qué es el street marketing, en qué se diferencia del marketing de guerrilla y cuándo usar cada uno dentro de una campaña BTL, con ejemplos reales.',
-    coverUrl: '/media/activacion-02.jpg',
+    coverUrl: '/media/blog/botarga-de-marca-en-tienda.jpg',
     location: 'Antioquia',
     niches: ['consumo-masivo'],
     keywords: [
