@@ -1,20 +1,29 @@
 [
   {
-    "destino": "podcast-mercado-inmobiliario",
-    "origen": "https://i.ytimg.com/vi/CDTOJja6R9U/maxresdefault.jpg",
-    "pie": "Andrés Giraldo, economista y ex Camacol Antioquia, en el episodio 001 de Conexión Podcast.",
-    "fuente": "https://www.youtube.com/watch?v=CDTOJja6R9U"
+    "destino": "promotoria-volanteo-punto-de-venta",
+    "origen": "C:/Users/sebas/OneDrive/Documentos/Desktop/contraste fotos/Videos contraste -20261204T154220Z-1-001/Videos contraste/IMG_8047.HEIC",
+    "pie": "Equipo de promotoría entregando volantes en la entrada de un punto de venta, con inflable de marca y bandera.",
+    "fuente": "Archivo de Contraste Agencia",
+    "anclaje": 0.35
   },
   {
-    "destino": "podcast-invertir-propiedad-raiz",
-    "origen": "https://i.ytimg.com/vi/nImG23dqoso/maxresdefault.jpg",
-    "pie": "Santiago Cardona, de Grupo REDI y profesor de EAFIT, en el episodio 002 de Conexión Podcast.",
-    "fuente": "https://www.youtube.com/watch?v=nImG23dqoso"
+    "destino": "inflable-de-marca-en-punto-de-venta",
+    "origen": "C:/Users/sebas/OneDrive/Documentos/Desktop/contraste fotos/Videos contraste -20261204T154220Z-1-001/Videos contraste/IMG_8048.HEIC",
+    "pie": "Inflable de marca y bandera tipo vela montados en la fachada de la tienda: visibilidad que se ve desde la otra acera.",
+    "fuente": "Archivo de Contraste Agencia",
+    "anclaje": 0.3
   },
   {
-    "destino": "podcast-vida-con-proposito",
-    "origen": "https://i.ytimg.com/vi/64dXCld4I8o/maxresdefault.jpg",
-    "pie": "Óscar Arroyave y Vivi abren Conexión Podcast en el episodio 000, grabado en Medellín.",
-    "fuente": "https://www.youtube.com/watch?v=64dXCld4I8o"
+    "destino": "impulso-en-centro-comercial",
+    "origen": "C:/Users/sebas/OneDrive/Documentos/Desktop/contraste fotos/Videos contraste -20261204T154220Z-1-001/Videos contraste/IMG_8084.HEIC",
+    "pie": "Impulso de producto en centro comercial: la promotora muestra la referencia que se está activando.",
+    "fuente": "Archivo de Contraste Agencia",
+    "anclaje": 0.12
+  },
+  {
+    "destino": "exhibicion-de-marca-en-isla",
+    "origen": "C:/Users/sebas/OneDrive/Documentos/Desktop/contraste fotos/Videos contraste -20261204T154220Z-1-001/Videos contraste/IMG_8085.HEIC",
+    "pie": "Exhibición de marca en isla, con producto agrupado por línea y la pieza gráfica a la altura de los ojos.",
+    "fuente": "Archivo de Contraste Agencia"
   }
 ]

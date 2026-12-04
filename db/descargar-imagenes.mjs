@@ -142,12 +142,24 @@ async function main() {
         await writeFile(crudo, await readFile(item.origen))
       }
 
+      // Dos pasos a propósito. El decodificador de HEIC de ffmpeg arma un
+      // filtergraph complejo por su cuenta (las fotos de iPhone pueden venir
+      // en varios tiles), y eso choca con un -vf simple: "Simple and complex
+      // filtering cannot be used together". Decodificar primero a PNG sin
+      // filtros y escalar después funciona con cualquier formato de entrada.
+      const anclaje = typeof item.anclaje === 'number' ? Math.min(1, Math.max(0, item.anclaje)) : 0.5
+      const intermedio = path.join(TEMPORAL, item.destino + '.png')
+      await correr(ffmpeg, ['-y', '-i', crudo, '-frames:v', '1', '-update', '1', intermedio])
+
       await correr(ffmpeg, [
         '-y',
         '-i',
-        crudo,
+        intermedio,
         '-vf',
-        `scale=${ANCHO}:${ALTO}:force_original_aspect_ratio=increase,crop=${ANCHO}:${ALTO}`,
+        // `anclaje` decide por dónde se corta lo que sobra: 0 es por arriba,
+        // 0.5 el centro (lo normal) y 1 por abajo. En un retrato vertical el
+        // centro corta la cabeza, así que esos van sobre 0.15.
+        `scale=${ANCHO}:${ALTO}:force_original_aspect_ratio=increase,crop=${ANCHO}:${ALTO}:(iw-ow)/2:(ih-oh)*${anclaje}`,
         '-q:v',
         '4',
         final,
