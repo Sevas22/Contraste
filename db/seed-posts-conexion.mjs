@@ -29,14 +29,15 @@ import { posts as tanda7 } from './posts-semana-7.mjs'
 import { posts as tanda8 } from './posts-semana-8.mjs'
 import { posts as tanda9 } from './posts-semana-9.mjs'
 import { posts as tanda10 } from './posts-semana-10.mjs'
+import { posts as tanda11 } from './posts-semana-11.mjs'
 
 /** Qué tanda se carga. Las dos se conocen entre sí para validar los enlaces cruzados. */
-const TANDAS = { 1: tanda1, 2: tanda2, 3: tanda3, 4: tanda4, 5: tanda5, 6: tanda6, 7: tanda7, 8: tanda8, 9: tanda9, 10: tanda10 }
+const TANDAS = { 1: tanda1, 2: tanda2, 3: tanda3, 4: tanda4, 5: tanda5, 6: tanda6, 7: tanda7, 8: tanda8, 9: tanda9, 10: tanda10, 11: tanda11 }
 const elegida = (process.argv.find((a) => a.startsWith('--tanda=')) || '--tanda=1').split('=')[1]
 const posts = TANDAS[elegida]
 if (!posts) {
   console.error(`
-✗ Tanda desconocida: ${elegida}. Usa --tanda=1 … --tanda=10.
+✗ Tanda desconocida: ${elegida}. Usa --tanda=1 … --tanda=11.
 `)
   process.exit(1)
 }
@@ -92,7 +93,7 @@ async function main() {
     '/preguntas-frecuentes',
     ...nichos.map((n) => `/${n.slug}`),
     // Todas las tandas: los artículos se enlazan entre sí aunque se carguen aparte
-    ...[...tanda1, ...tanda2, ...tanda3, ...tanda4, ...tanda5, ...tanda6, ...tanda7, ...tanda8, ...tanda9, ...tanda10].map((p) => `/blog/${p.slug}`),
+    ...[...tanda1, ...tanda2, ...tanda3, ...tanda4, ...tanda5, ...tanda6, ...tanda7, ...tanda8, ...tanda9, ...tanda10, ...tanda11].map((p) => `/blog/${p.slug}`),
   ])
 
   let hayFallos = false

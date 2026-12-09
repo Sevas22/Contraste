@@ -79,6 +79,11 @@ const T = {
   permisos: ['permisos-para-activaciones-en-espacio-publico', 'Permisos para activaciones en espacio público'],
   municipios: ['activaciones-btl-en-municipios-de-antioquia', 'Activaciones BTL en municipios de Antioquia'],
   puntos: ['como-elegir-los-puntos-de-una-activacion', 'Cómo elegir los puntos de una activación'],
+  calendario: ['calendario-comercial-2027-para-activaciones-btl', 'Calendario comercial 2027'],
+  barranquilla: ['agencia-btl-en-barranquilla', 'Agencia BTL en Barranquilla'],
+  farmacias: ['activaciones-btl-en-farmacias-y-droguerias', 'Activaciones BTL en farmacias y droguerías'],
+  datosPersonales: ['datos-personales-en-una-activacion-btl', 'Datos personales en una activación'],
+  informe: ['informe-de-una-activacion-btl-que-debe-incluir', 'Informe de una activación BTL'],
 }
 
 /**
@@ -91,21 +96,21 @@ const RELACIONADOS = {
   atlBtl: ['queEsBtl', 'campanas', 'digital'],
   experiencial: ['queEsBtl', 'queHace', 'patrocinio'],
   estrategias: ['metricas', 'queHace', 'auditoria'],
-  metricas: ['estrategias', 'agenciaFirmar', 'auditoria'],
+  metricas: ['informe', 'estrategias', 'agenciaFirmar'],
   ejemplos: ['queEsBtl', 'medellin', 'produccion'],
 
   // Contratación.
   queHace: ['vsEventos', 'costos', 'agenciaFirmar'],
   costos: ['agenciaFirmar', 'queHace', 'produccion'],
-  agenciaFirmar: ['costos', 'vsEventos', 'metricas'],
+  agenciaFirmar: ['costos', 'datosPersonales', 'metricas'],
   vsEventos: ['queHace', 'produccion', 'costos'],
   medellin: ['bogota', 'cali', 'queHace'],
   bogota: ['medellin', 'cali', 'retail'],
-  cali: ['medellin', 'bogota', 'street'],
+  cali: ['barranquilla', 'medellin', 'street'],
 
   // Punto de venta.
   tat: ['retail', 'merchandising', 'auditoria'],
-  retail: ['tat', 'merchandising', 'mecanicas'],
+  retail: ['tat', 'farmacias', 'merchandising'],
   pop: ['merchandising', 'auditoria', 'tat'],
   merchandising: ['pop', 'auditoria', 'retail'],
   auditoria: ['merchandising', 'pop', 'metricas'],
@@ -120,7 +125,7 @@ const RELACIONADOS = {
   roadshow: ['produccion', 'medellin', 'campanas'],
   patrocinio: ['stands', 'experiencial', 'metricas'],
   lanzamiento: ['campanas', 'degustaciones', 'produccion'],
-  campanas: ['costos', 'metricas', 'mecanicas'],
+  campanas: ['costos', 'informe', 'mecanicas'],
 
   // Equipo.
   equipo: ['embajadores', 'queHace', 'endomarketing'],
@@ -133,20 +138,20 @@ const RELACIONADOS = {
   servicios: ['tech', 'embajadores', 'leads'],
   vivienda: ['sala', 'leads', 'inmobiliarioLanzamiento'],
   sala: ['vivienda', 'leads', 'experiencial'],
-  leads: ['sala', 'digital', 'metricas'],
+  leads: ['sala', 'datosPersonales', 'metricas'],
 
   // Formatos y temporada.
   street: ['experiencial', 'cali', 'puerta'],
   digital: ['leads', 'metricas', 'experiencial'],
-  finDeAno: ['regreso', 'retail', 'campanas'],
-  regreso: ['finDeAno', 'retail', 'merchandising'],
+  finDeAno: ['calendario', 'regreso', 'campanas'],
+  regreso: ['calendario', 'finDeAno', 'merchandising'],
   universidades: ['mecanicas', 'tech', 'degustaciones'],
 
   // Tanda 9: long tail transaccional. Apuntan entre sí y a la decisión.
   contratar: ['cotizacion', 'agenciaFirmar', 'errores'],
   cotizacion: ['contratar', 'costos', 'agenciaFirmar'],
   cuantas: ['equipo', 'costos', 'errores'],
-  alimentos: ['degustaciones', 'retail', 'tat'],
+  alimentos: ['degustaciones', 'farmacias', 'tat'],
   errores: ['campanas', 'contratar', 'metricas'],
 
   // Tanda 10: local y selección de puntos.
@@ -155,6 +160,13 @@ const RELACIONADOS = {
   permisos: ['produccion', 'errores', 'agenciaFirmar'],
   municipios: ['medellin', 'roadshow', 'ejemplos'],
   puntos: ['campanas', 'errores', 'metricas'],
+
+  // Tanda 11: planeación de año, cuarta plaza, canal farmacia y cierre.
+  calendario: ['finDeAno', 'contratar', 'puntos'],
+  barranquilla: ['cali', 'contratar', 'puntos'],
+  farmacias: ['retail', 'costos', 'merchandising'],
+  datosPersonales: ['leads', 'agenciaFirmar', 'metricas'],
+  informe: ['metricas', 'cotizacion', 'errores'],
 }
 
 // `vivienda` apuntaba a una clave que no existe; se corrige aquí para no
