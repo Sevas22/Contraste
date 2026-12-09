@@ -207,6 +207,8 @@ export const clients = [
   { name: 'Premium Plaza', logo: '/clients/blanco/premium-plaza.png' },
   { name: 'Movo', logo: '/clients/blanco/movo.png' },
   { name: 'COMD', logo: '/clients/blanco/comd.png' },
+  { name: 'Ara', logo: '/clients/blanco/ara.png' },
+  { name: 'Bioderma', logo: '/clients/blanco/bioderma.png' },
 ] as const
 
 /** Slides del hero a pantalla completa — mismo ritmo que el slider del WordPress. */
